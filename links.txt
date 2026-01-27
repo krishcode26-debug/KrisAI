@@ -1,0 +1,43 @@
+https://github.com/remeshdatascience/gurukul_training_1  - Vector DB
+
+https://github.com/nsarunkumar95/langchain-tutorials/ - Langchain
+
+
+cmd prompt 
+ollama serv
+
+vs code
+install python
+
+python -m venv .venv
+
+Set-ExecutionPolicy RemoteSigned -Scope CurrentUser
+
+cd .venv
+cd scripts
+.\activate
+
+uv sync --native-tls
+
+pip install --upgrade langchain langchain-community langchain-text-splitters langchain-huggingface faiss-cpu pypdf python-dotenv transformers
+
+python.exe -m pip install --upgrade pip
+
+ollama list
+
+pip install -r requirements.txt                                                                
+
+pip install fastmcp
+
+https://www.geeksforgeeks.org/python/how-to-use-yfinance-api-with-python/
+
+https://github.com/remeshDataScience/gurukul_training_1
+
+https://github.com/RemeshCK/gurukul_day_4
+
+npm config set strict-ssl false
+	
+npm cache clean --force
+
+mcp
+npx @modelcontextprotocol/inspector 
